@@ -1,6 +1,8 @@
 # Changelog
 
 ## v1.0.12
+ * Fix brush and text preview crashes caused by the editor effect-manager color lookup
+ * Show Amethyst as the developer on the Geode mod page
  * Update Editor Tab api to v3 format
  * Update to Geode v6 - 2.2091
 
