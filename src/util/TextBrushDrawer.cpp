@@ -247,7 +247,7 @@ void TextBrushDrawer::updateOverlay() {
         else {
             // Draw the rest normally
             for (auto const& object : objectList) {
-                (void)object->drawIntoDrawNode(m_overlay, BrushManager::get()->getColor());
+                (void)object->drawIntoDrawNode(m_overlay, ccc3(255, 255, 255));
             }
         }
     }
