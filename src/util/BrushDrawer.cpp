@@ -23,6 +23,7 @@ void BrushDrawer::updateOverlay() {
 
     // Preview rendering should not depend on the editor effect manager.
     // Final placed objects still use the configured color ID in updateLine().
+    // This keeps the live preview independent of GD's effect-manager color lookup.
     auto lineColor = ccc3(255, 255, 255);
 
     for (auto const& objectList : convertedObjects) {
