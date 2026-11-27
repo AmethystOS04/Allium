@@ -21,7 +21,9 @@ void BrushDrawer::handleTouchEnd(cocos2d::CCPoint const& point) {}
 void BrushDrawer::updateOverlay() {
     auto convertedObjects = this->initializeConverter()->handleExtension();
 
-    auto lineColor = BrushManager::get()->getColor();
+    // Preview rendering should not depend on the editor effect manager.
+    // Final placed objects still use the configured color ID in updateLine().
+    auto lineColor = ccc3(255, 255, 255);
 
     for (auto const& objectList : convertedObjects) {
         for (auto const& object : objectList) {
